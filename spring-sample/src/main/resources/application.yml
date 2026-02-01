@@ -1,0 +1,8 @@
+server:
+  port: 8080
+
+# NOTE: Do NOT commit real secrets.
+# These are placeholders so the app can start.
+telegram:
+  botToken: "${TELEGRAM_BOT_TOKEN:}"
+  webhookSecret: "${TELEGRAM_WEBHOOK_SECRET:change-me}"
